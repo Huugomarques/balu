@@ -18,9 +18,9 @@ Site: [hibalu.com](https://hibalu.com) · Instagram: [@balu_robot](https://www.i
 - **Examina a segurança do Mac.** Oito pontos, sem pedir senha de administrador.
 - **Sabe ficar quieto.** 25 minutos, uma hora ou até de manhã.
 
-| Conversa | Foco |
+| Ele responde na tela | Foco |
 |---|---|
-| ![Conversa](imagens/conversa.png) | ![Foco](imagens/foco.png) |
+| ![O painel da barra do Mac e o Balu respondendo num balão](imagens/resposta.png) | ![Foco](imagens/foco.png) |
 
 ## As poses
 
