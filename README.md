@@ -1,48 +1,48 @@
-<p align="center"><img src="imagens/icone.png" width="112" alt="Ícone do Balu"></p>
+<p align="center"><img src="imagens/icone.png" width="112" alt="Balu icon"></p>
 
 # Balu
 
-Um robô 3D que mora na tela do seu Mac. Ele anda, reage ao que você faz, responde perguntas e cuida de notas, tarefas e agenda.
+A 3D robot that lives on your Mac screen. It walks around, reacts to what you do, answers questions, and takes care of notes, tasks and your calendar.
 
-Site: [hibalu.com](https://hibalu.com) · Instagram: [@balu_robot](https://www.instagram.com/balu_robot/)
+Website: [hibalu.com](https://hibalu.com) · Instagram: [@balu_robot](https://www.instagram.com/balu_robot/)
 
-![Início](imagens/inicio.png)
+![Home](imagens/inicio.png)
 
-> Este repositório é uma vitrine. Ele mostra como o Balu é feito, com imagens, a arquitetura e dois arquivos do projeto. O código completo do app não é público.
+> This repository is a showcase. It shows how Balu is made, with images, the architecture and two files from the project. The app's full source code is not public.
 
-## O que ele faz
+## What it does
 
-- **Responde sem internet.** Vem com um modelo de IA que roda no próprio Mac.
-- **Usa a sua conta, se você quiser.** ChatGPT, Grok ou Gemini.
-- **Mostra o seu dia.** Notas, tarefas, clima e agenda numa tela só.
-- **Examina a segurança do Mac.** Oito pontos, sem pedir senha de administrador.
-- **Sabe ficar quieto.** 25 minutos, uma hora ou até de manhã.
+- **Answers without internet.** It comes with an AI model that runs on the Mac itself.
+- **Uses your account, if you want.** ChatGPT, Grok or Gemini.
+- **Shows your day.** Notes, tasks, weather and calendar on a single screen.
+- **Checks your Mac's security.** Eight checks, without asking for an administrator password.
+- **Knows how to stay quiet.** 25 minutes, an hour, or until morning.
 
-| Ele responde na tela | Foco |
+| It answers on screen | Focus |
 |---|---|
-| ![O painel da barra do Mac e o Balu respondendo num balão](imagens/resposta.png) | ![Foco](imagens/foco.png) |
+| ![The Mac menu bar panel and Balu answering in a speech bubble](imagens/resposta.png) | ![Focus](imagens/foco.png) |
 
-## As poses
+## The poses
 
-![Poses do Balu](imagens/poses.png)
+![Balu's poses](imagens/poses.png)
 
-O robô é desenhado por código em SceneKit, e um teste confere se os objetos que ele segura não atravessam o corpo.
+The robot is drawn in code with SceneKit, and a test checks that the objects it holds don't clip through its body.
 
-## Tecnologia
+## Technology
 
-Swift, AppKit, SceneKit e SwiftUI, sem bibliotecas de terceiros no código do app. A IA local usa o [llama.cpp](https://github.com/ggml-org/llama.cpp) com o modelo Gemma. Feito para Apple Silicon e macOS 26.
+Swift, AppKit, SceneKit and SwiftUI, with no third-party libraries in the app code. The local AI uses [llama.cpp](https://github.com/ggml-org/llama.cpp) with the Gemma model. Built for Apple Silicon and macOS 26.
 
-## O que há aqui
+## What's here
 
-- [ARQUITETURA.md](ARQUITETURA.md): como as partes se encaixam e a árvore de pastas
-- [codigo/Seguranca.swift](codigo/Seguranca.swift): o exame de segurança do Mac
-- [codigo/Sincronia.swift](codigo/Sincronia.swift): o teste da sincronização de notas e lembretes
-- [CHANGELOG.md](CHANGELOG.md): histórico de versões
+- [ARQUITETURA.md](ARQUITETURA.md): how the parts fit together and the folder tree
+- [codigo/Seguranca.swift](codigo/Seguranca.swift): the Mac security check
+- [codigo/Sincronia.swift](codigo/Sincronia.swift): the notes and reminders sync test
+- [CHANGELOG.md](CHANGELOG.md): version history
 
-Os dois arquivos de código são para leitura: dependem do resto do app para compilar.
+The two code files are for reading: they depend on the rest of the app to compile.
 
-## Licença
+## License
 
-Todos os direitos reservados. Veja [LICENSE](LICENSE).
+All rights reserved. See [LICENSE](LICENSE).
 
-Criado por Hugo Marques.
+Created by Hugo Marques.
